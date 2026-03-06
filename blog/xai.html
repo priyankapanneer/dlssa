@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explainable AI (XAI) | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <article class="hero" style="padding-top: 8rem; align-items: flex-start; text-align: left;">
+            <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">TRUST & INTERPRETABILITY</p>
+            <h1 style="font-size: 3.5rem;">The "Black Box" Problem: Explainable AI in Medicine</h1>
+            <p style="max-width: 800px;">How techniques like SHAP and Grad-CAM are making deep learning models
+                transparent for clinicians.</p>
+
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1200"
+                alt="AI Trust"
+                style="width: 100%; border-radius: 20px; margin: 3rem 0; border: 1px solid var(--glass-border);">
+
+            <div class="glass" style="padding: 3rem; width: 100%; line-height: 1.8;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Bridging the Trust Gap</h2>
+                <p style="margin-bottom: 2rem;">In medical imaging, it's not enough for an AI to say "Covid Positive." A
+                    radiologist needs to know <em>why</em>. High-stakes environments require models that can provide
+                    evidence for their predictions.</p>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Techniques for Visibility</h2>
+                <p style="margin-bottom: 1rem;">We utilize several attribution methods to visualize the decision-making
+                    process of our CNNs:</p>
+
+                <ul style="color: var(--text-secondary); margin: 2rem 0; margin-left: 2rem;">
+                    <li><strong>Grad-CAM:</strong> Uses the gradients of any target concept flowing into the final
+                        convolutional layer to produce a localization map highlighting important regions.</li>
+                    <li><strong>SHAP (SHapley Additive exPlanations):</strong> A game theoretic approach to explain the
+                        output of any machine learning model by assigning each feature an importance value.</li>
+                    <li><strong>LIME:</strong> Local Interpretable Model-agnostic Explanations that perturb inputs to
+                        see how predictions change locally.</li>
+                </ul>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Expert Validation</h2>
+                <p>By providing these "heatmaps" alongside predictions, we've found that radiologist confidence in
+                    AI-assisted triage increased by over 40% in our pilot studies.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/blog.html" class="active">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <section style="padding-top: 8rem;">
+            <h1 class="section-title">Latest Articles</h1>
+            <div class="grid">
+                <article class="card glass">
+                    <div class="card-img-wrapper">
+                        <img src="/xray.png" class="card-img" alt="X-ray Diagnosis">
+                    </div>
+                    <div class="card-content">
+                        <h3>Deep Learning for Automated COVID-19 Detection</h3>
+                        <p>A comprehensive review of the state-of-the-art CNN models used for rapid chest X-ray
+                            screening and diagnosis.</p>
+                        <a href="/blog/diagnostics.html" class="read-more">Read Full Case Study</a>
+                    </div>
+                </article>
+                <article class="card glass">
+                    <div class="card-img-wrapper">
+                        <img src="/drugs.png" class="card-img" alt="Drug Discovery">
+                    </div>
+                    <div class="card-content">
+                        <h3>AI-Powered Therapeutics & Drug Discovery</h3>
+                        <p>How Graph Neural Networks are accelerating the search for effective treatments through
+                            virtual screening.</p>
+                        <a href="/blog/drug-discovery.html" class="read-more">Read Full Case Study</a>
+                    </div>
+                </article>
+                <article class="card glass">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=800"
+                            class="card-img" alt="Forecasting">
+                    </div>
+                    <div class="card-content">
+                        <h3>Forecasting Pandemic Trends with Transformers</h3>
+                        <p>Integrating classical epidemiological models with Deep Learning to predict case surges and
+                            mutation patterns.</p>
+                        <a href="/blog/forecasting.html" class="read-more">Read Full Case Study</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

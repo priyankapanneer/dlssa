@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Federated Learning | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <article class="hero" style="padding-top: 8rem; align-items: flex-start; text-align: left;">
+            <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">DATA PRIVACY</p>
+            <h1 style="font-size: 3.5rem;">Federated Learning: Training AI on Private Medical Data</h1>
+            <p style="max-width: 800px;">How we train global AI models without ever seeing a single patient's private
+                medical record.</p>
+
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc48?auto=format&fit=crop&q=80&w=1200"
+                alt="Data Privacy AI"
+                style="width: 100%; border-radius: 20px; margin: 3rem 0; border: 1px solid var(--glass-border);">
+
+            <div class="glass" style="padding: 3rem; width: 100%; line-height: 1.8;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">The Data Silo Dilemma</h2>
+                <p style="margin-bottom: 2rem;">Medical data is highly sensitive. Privacy regulations like GDPR and
+                    HIPAA make it difficult to aggregate large datasets from multiple hospitals into a single central
+                    server. This creates "data silos" that limit the performance of deep learning models.</p>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Moving the Model, Not the Data</h2>
+                <p style="margin-bottom: 1rem;">Federated Learning (FL) reverses the traditional paradigm. Instead of
+                    bringing data to the model, we bring the model to the data:</p>
+
+                <ol style="color: var(--text-secondary); margin: 2rem 0; margin-left: 2rem;">
+                    <li>A global model is sent to participating hospitals.</li>
+                    <li>Each hospital trains the model locally on their private X-ray/CT images.</li>
+                    <li>Only the encrypted <strong>model updates</strong> (gradients) are sent back to a central server.
+                    </li>
+                    <li>The server averages these updates to improve the global model and redeploys it.</li>
+                </ol>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Security First</h2>
+                <p>By using Differential Privacy and Secure Multi-Party Computation, we ensure that individual patient
+                    data can never be reconstructed from the model updates, allowing for global collaboration with zero
+                    privacy risk.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

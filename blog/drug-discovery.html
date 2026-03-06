@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Therapeutics | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <article class="hero" style="padding-top: 8rem; align-items: flex-start; text-align: left; max-width: 900px;">
+            <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">PHARMACOLOGY & GRAPHS</p>
+            <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 2rem;">AI-Powered Therapeutics & Drug
+                Discovery</h1>
+
+            <p style="font-size: 1.25rem; color: var(--text-secondary); margin-bottom: 3rem;">The traditional drug
+                discovery timeline — often spanning over a decade and costing billions — was a luxury we couldn't afford
+                during the pandemic. Deep Learning on molecular data accelerated the identifying of existing drugs that
+                could be repurposed for SARS-CoV-2 treatment.</p>
+
+            <img src="/drugs.png" alt="Drug Discovery Visualization"
+                style="width: 100%; border-radius: 20px; margin-bottom: 3rem; border: 1px solid var(--glass-border);">
+
+            <div class="glass" style="padding: 3rem; width: 100%; line-height: 1.8;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Graph Neural Networks: Coding the Molecular
+                    World</h2>
+                <p style="margin-bottom: 1.5rem;">Unlike images, molecules are best represented as graphs. Atoms serve
+                    as nodes, and chemical bonds as edges. Graph Neural Networks (GNNs) allow the AI to "reason" about
+                    the spatial and chemical relationships between atoms, predicting how a drug candidate might bind to
+                    viral proteins.</p>
+
+
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Virtual Screening & Repurposing</h2>
+                <p style="margin-bottom: 1.5rem;">By screening thousands of FDA-approved drugs in a "digital twin"
+                    environment of the SARS-CoV-2 main protease, researchers identified several candidates that
+                    interfere with viral replication. This virtual screening pipeline includes:</p>
+
+                <ul style="color: var(--text-secondary); margin-bottom: 2rem; margin-left: 2rem;">
+                    <li><strong>Molecular Representation:</strong> Using RDKit and SMILES strings to generate graph
+                        embeddings.</li>
+                    <li><strong>Binding Affinity Prediction:</strong> Estimating the Gibbs free energy of the
+                        drug-protein complex.</li>
+                    <li><strong>Toxicity Filtering:</strong> Ensuring the identified candidates have safe
+                        pharmacokinetic profiles.</li>
+                </ul>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Future of Pharmacology</h2>
+                <p style="margin-bottom: 2rem;">This methodology is now being used to design "de-novo" molecules —
+                    entirely new chemical structures engineered specifically to target conserved regions of
+                    coronaviruses, potentially providing a universal treatment for future variants.</p>
+
+                <img src="https://images.unsplash.com/photo-1579152276515-38500201103c?auto=format&fit=crop&q=80&w=1200"
+                    alt="Laboratory Research" style="width: 100%; border-radius: 12px; margin-bottom: 3rem;">
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">References & Real-time Publications</h2>
+                <div style="font-size: 0.9rem; color: var(--text-secondary);">
+                    <p style="margin-bottom: 1rem;">[1] Molecular Pharma AI (2025). "Prediction of Coronavirus
+                        Inhibitors in Drug Discovery through Deep Learning." <em>ICCK Journal</em>. <a
+                            href="https://icck.org/publications/2025" target="_blank"
+                            style="color: var(--primary);">View 2025 Publication</a></p>
+                    <p style="margin-bottom: 1rem;">[2] Anderson, L. et al. (2024). "Generative Models for De-novo
+                        Antiviral Molecular Design." <em>Journal of Chemical Information</em>.</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative. Pioneering AI Medicine.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

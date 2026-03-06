@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html" class="active">Research</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <section style="padding-top: 8rem;">
+            <h1 class="section-title">Academic Research</h1>
+            <p style="text-align: center; color: var(--text-secondary); max-width: 800px; margin: 0 auto 4rem;">Detailed
+                technical analysis of the Deep Learning architectures used in our studies.</p>
+
+            <div class="glass" style="padding: 3rem; margin-bottom: 3rem;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">1. COVID-19 Detection Using Modified
+                    MobileNetV2</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);">This study (Akter et al., 2021) leverages
+                    deep learning on chest X-ray images for rapid automated screening. By evaluating eleven different
+                    CNN models, the researchers identified MobileNetV2 as the most promising architecture for further
+                    optimization.</p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; margin-bottom: 2rem; line-height: 2;">
+                    <li><strong>Architecture:</strong> Modified MobileNetV2 with enhanced data augmentation.</li>
+                    <li><strong>Dataset:</strong> 13,808 original images (augmented to 52,000 samples).</li>
+                    <li><strong>Results:</strong> Achieved a peak accuracy of <strong>98%</strong> in classification.
+                    </li>
+                </ul>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8614951/" target="_blank" class="read-more">View on
+                    PMC</a>
+            </div>
+
+            <div class="glass" style="padding: 3rem; margin-bottom: 3rem;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">2. Diagnosis, Prognosis and Treatment
+                    Selection</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);">A comprehensive review of how Deep
+                    Learning (DL) functions as a decision-support tool across the entire patient care cycle. The
+                    research highlights the evolution from early models like COVID-Net (93.3% accuracy) to 2022's
+                    C-COVIDNet (97.5% accuracy).</p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; margin-bottom: 2rem; line-height: 2;">
+                    <li><strong>Clinical Integration:</strong> Combining multi-omics and imaging data for personalized
+                        treatment.</li>
+                    <li><strong>Drug Repurposing:</strong> Using DL to investigate synergistic medicine combinations and
+                        accelerate development.</li>
+                    <li><strong>Prognosis:</strong> Predicting disease progression and identifying high-mortality risks.
+                    </li>
+                </ul>
+                <a href="https://doi.org/10.3390/math11061279" target="_blank" class="read-more">View Full Article</a>
+            </div>
+
+            <div class="glass" style="padding: 3rem; margin-bottom: 3rem;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">3. Deep Learning-Based Detection Methods</h2>
+                <p style="margin-bottom: 1rem; color: var(--text-secondary);">Research published in <em>Computers in
+                        Biology and Medicine</em> (2022) provides a critical survey of automated segmentation and
+                    classification methods. It addresses the challenges of distinguishing COVID-19 manifestations from
+                    other lung conditions.</p>
+                <ul style="color: var(--text-secondary); margin-left: 2rem; margin-bottom: 2rem; line-height: 2;">
+                    <li><strong>Review Focus:</strong> Comprehensive evaluation of transfer learning and fine-tuning
+                        techniques.</li>
+                    <li><strong>Segmentation:</strong> Automated identification of ground-glass opacities in CT and
+                        X-ray scans.</li>
+                    <li><strong>Challenges:</strong> Handling phenotypically similar viral pneumonias and data privacy.
+                    </li>
+                </ul>
+                <a href="https://www.sciencedirect.com/science/article/pii/S0010482522000257" target="_blank"
+                    class="read-more">View Code & Article</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

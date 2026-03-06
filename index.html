@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepCOVID AI | Advancing Pandemic Research</title>
+  <meta name="description"
+    content="DeepCOVID AI - Exploring the intersection of Deep Learning and COVID-19 research. From diagnostic CNNs to drug discovery using GNNs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <nav id="navbar">
+    <a href="/" class="logo">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 4L28 10V22L16 28L4 22V10L16 4Z" stroke="url(#paint0_linear)" stroke-width="2" />
+        <circle cx="16" cy="16" r="4" fill="url(#paint0_linear)" />
+        <defs>
+          <linearGradient id="paint0_linear" x1="4" y1="4" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#00f2fe" />
+            <stop offset="1" stop-color="#4facfe" />
+          </linearGradient>
+        </defs>
+      </svg>
+      DeepCOVID AI
+    </a>
+    <div class="nav-links">
+      <a href="/" class="active">Home</a>
+      <a href="/research.html">Research</a>
+      <a href="/blog.html">Blog</a>
+      <a href="/about.html">About</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <h1 class="animate">Deep Learning for Global Health</h1>
+      <p class="animate delay-1">Exploring the cutting edge of AI-driven research in the fight against COVID-19 and
+        future pandemics.</p>
+      <div class="animate delay-2">
+        <a href="/blog.html" class="cta-button">Explore Research</a>
+      </div>
+      <img src="/hero.png" alt="Futuristic AI Health Visualization"
+        style="width: 100%; max-width: 1000px; border-radius: 24px; margin-top: 4rem; box-shadow: 0 20px 50px rgba(0,0,0,0.5); border: 1px solid var(--glass-border);"
+        class="animate delay-3">
+    </header>
+
+    <section id="featured">
+      <h2 class="section-title">Latest Breakthroughs</h2>
+      <div class="grid">
+        <!-- Post 1 -->
+        <article class="card glass">
+          <div class="card-img-wrapper">
+            <img src="/xray.png" alt="X-ray AI Diagnosis" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3>Automated COVID-19 Detection</h3>
+            <p>Achieving radiologist-level accuracy in COVID-19 detection using modified MobileNetV2 with attention
+              mechanisms.</p>
+            <a href="/blog/diagnostics.html" class="read-more">Read Full Case Study</a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="card glass">
+          <div class="card-img-wrapper">
+            <img src="/drugs.png" alt="Drug Discovery AI" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3>AI-Powered Therapeutics</h3>
+            <p>How we identified potential therapeutic candidates by modeling molecular structures as complex directed
+              graphs.</p>
+            <a href="/blog/drug-discovery.html" class="read-more">Read Full Case Study</a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="card glass">
+          <div class="card-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=800"
+              alt="Pandemic Modeling" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3>Forecasting Pandemic Trends</h3>
+            <p>Scaling standard SEIR models with Deep Learning Transformers to predict mutations and transmission
+              patterns.</p>
+            <a href="/blog/forecasting.html" class="read-more">Read Full Case Study</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="logo" style="justify-content: center;">DeepCOVID AI</div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Citation</a>
+        <a href="#">Contact</a>
+      </div>
+      <p class="copyright">© 2026 DeepCOVID AI Research Initiative. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

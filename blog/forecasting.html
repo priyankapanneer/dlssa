@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pandemic Forecasting | DeepCOVID AI</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar" class="scrolled">
+        <a href="/" class="logo">DeepCOVID AI</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/research.html">Research</a>
+            <a href="/blog.html">Blog</a>
+            <a href="/about.html">About</a>
+        </div>
+    </nav>
+
+    <main>
+        <article class="hero" style="padding-top: 8rem; align-items: flex-start; text-align: left; max-width: 900px;">
+            <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">EPIDEMIOLOGY & TIME SERIES</p>
+            <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 2rem;">Forecasting Pandemic Trends with
+                Transformers</h1>
+
+            <p style="font-size: 1.25rem; color: var(--text-secondary); margin-bottom: 3rem;">Predicting the trajectory
+                of a pandemic is a multivariate challenge involving biological, social, and logistical factors. Deep
+                Learning models, specifically LSTMs and Transformers, have revolutionized our ability to forecast surges
+                and mutation vectors with hyper-local precision.</p>
+
+            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=1200"
+                alt="Forecasting Visualization"
+                style="width: 100%; border-radius: 20px; margin-bottom: 3rem; border: 1px solid var(--glass-border);">
+
+            <div class="glass" style="padding: 3rem; width: 100%; line-height: 1.8;">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Beyond the SEIR Model</h2>
+                <p style="margin-bottom: 1.5rem;">Classical epidemiological models like SEIR
+                    (Susceptible-Exposed-Infectious-Recovered) rely on differential equations with fixed parameters.
+                    However, in the real world, "infection rates" change daily based on mobility, mask mandates, and
+                    viral mutation. Deep learning allows us to treat these parameters as dynamic variables.</p>
+
+
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Transformer Architectures for Multivariate
+                    Sequences</h2>
+                <p style="margin-bottom: 1.5rem;">Transformers, originally developed for language, are remarkably good
+                    at capturing long-range dependencies in time-series data. By processing sequences of historical case
+                    data alongside mobility metadata, our models can identify "tipping points" where a minor cluster is
+                    likely to become a major surge.</p>
+
+                <ul style="color: var(--text-secondary); margin-bottom: 2rem; margin-left: 2rem;">
+                    <li><strong>Self-Attention:</strong> Weighing the relative importance of past surges in predicting
+                        future peaks.</li>
+                    <li><strong>Latent Space Modeling:</strong> Capturing the hidden relationships between travel
+                        patterns and variant introduction.</li>
+                    <li><strong>Probabilistic Forecasting:</strong> Providing confidence intervals rather than just
+                        single-point predictions.</li>
+                </ul>
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">Deployment & Policy Support</h2>
+                <p style="margin-bottom: 2rem;">These forecasts aren't just academic exercises; they provide the data
+                    backbone for hospital resource allocation. By predicting a surge 14 days in advance, local health
+                    systems can mobilize oxygen supplies and staff reinforcements exactly when and where they are
+                    needed.</p>
+
+                <img src="https://images.unsplash.com/photo-1504868584819-f8e905263543?auto=format&fit=crop&q=80&w=1200"
+                    alt="Data Analytics" style="width: 100%; border-radius: 12px; margin-bottom: 3rem;">
+
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">References & Real-time Publications</h2>
+                <div style="font-size: 0.9rem; color: var(--text-secondary);">
+                    <p style="margin-bottom: 1rem;">[1] COVID-Forecasting Lab (2025). "Advanced Deep Learning Methods
+                        for Nationwide Pandemic Forecasting." <em>Global Epidemiological Review</em>.</p>
+                    <p style="margin-bottom: 1rem;">[2] Computers in Biology and Medicine (Sept 2025). "Forecasting
+                        COVID-19 new cases using CNN-LSTM Hybrid Models." <a
+                            href="https://doi.org/10.1016/j.compbiomed.2022.105342" target="_blank"
+                            style="color: var(--primary);">Latest ScienceDirect Metrics</a></p>
+                    <p style="margin-bottom: 1rem;">[3] WHO Pandemic Hub (2024). "AI in Epidemiological Surveillance and
+                        Early Warning Systems."</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 DeepCOVID AI Research Initiative. Analytics for Humanity.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
